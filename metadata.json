@@ -1,0 +1,5 @@
+{
+  "name": "JobMatch AI",
+  "description": "A hybrid recommender system for job postings using Gemini API to analyze candidate profiles against job descriptions.",
+  "requestFramePermissions": []
+}
